@@ -1,0 +1,48 @@
+{
+  "agent_name": "Diff Analysis Agent",
+  "agent_id": "69949a47ac510d1e97a7ed4f",
+  "description": "Analyzes two uploaded code files, performs line-by-line comparison identifying additions, deletions, and modifications, generates structured diff output with syntax-aware context, and provides inline code suggestions when the user edits within the diff view",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "total_lines_original": "number",
+      "total_lines_modified": "number",
+      "additions": "number",
+      "deletions": "number",
+      "modifications": "number",
+      "detected_language": "string"
+    },
+    "diff_lines": [
+      {
+        "line_number_original": "number",
+        "line_number_modified": "number",
+        "type": "string",
+        "original_content": "string",
+        "modified_content": "string"
+      }
+    ],
+    "suggestion": "string"
+  },
+  "example_response": {
+    "summary": {
+      "total_lines_original": 0,
+      "total_lines_modified": 0,
+      "additions": 0,
+      "deletions": 0,
+      "modifications": 0,
+      "detected_language": "sample string"
+    },
+    "diff_lines": [
+      {
+        "line_number_original": 0,
+        "line_number_modified": 0,
+        "type": "sample string",
+        "original_content": "sample string",
+        "modified_content": "sample string"
+      }
+    ],
+    "suggestion": "sample string"
+  }
+}
